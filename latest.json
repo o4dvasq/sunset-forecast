@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-12T11:51:12.240Z",
+  "edition": "morning",
+  "date": "2026-12-12",
+  "rating": 23,
+  "rating_label": "Skip",
+  "phenomena": [
+    {
+      "id": "clean-light",
+      "title": "Clear sky, clean low light",
+      "strength": 0.45,
+      "sites": [],
+      "text": "Clear sky. Warm low side-light and long shadows, then a clean blue hour."
+    },
+    {
+      "id": "color",
+      "title": "Sunrise colour",
+      "strength": 0.1,
+      "sites": [
+        "twin-peaks",
+        "hawk-hill",
+        "grand-view",
+        "mount-tam",
+        "embarcadero"
+      ],
+      "text": "Best at Mount Tamalpais: 10 (Skip). Clear sky. Clean light, little color.",
+      "scores": {
+        "twin-peaks": 8,
+        "hawk-hill": 9,
+        "grand-view": 8,
+        "mount-tam": 10,
+        "embarcadero": 2
+      },
+      "best_site": "mount-tam"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "first-light-street",
+      "site": null,
+      "because": "clean-light",
+      "rank": 0.225,
+      "title": "Clear sky, clean low light",
+      "place": "the Embarcadero and Ferry Building, then North Beach and Chinatown",
+      "shot": "First sun on the waterfront and long shadows down the streets as the city starts up.",
+      "kit": "23mm f/2.8 or 27mm f/1.2",
+      "sim": "Classic Chrome",
+      "note": null,
+      "from": "2026-12-12T15:15:54.836Z",
+      "to": "2026-12-12T15:56:47.732Z"
+    }
+  ],
+  "text": "Sat, Dec 12, morning\nSKIP (23): Clear sky, clean low light\nFirst light 6:46am, sunrise 7:15am (bearing 119°), golden light until 7:56am\nAt Twin Peaks: 40°F, wind N 6 mph\n\nWEATHER\n- Clear sky, clean low light. Clear sky. Warm low side-light and long shadows, then a clean blue hour.\n- Sunrise colour. Best at Mount Tamalpais: 10 (Skip). Clear sky. Clean light, little color.\n\nSHOOT\n1. The Embarcadero and Ferry Building, then North Beach and Chinatown, 7:15am to 7:56am. First sun on the waterfront and long shadows down the streets as the city starts up. Lens: 23mm f/2.8 or 27mm f/1.2. Sim: Classic Chrome.\n\nTonight: Maybe (35), exceptionally clear air. Sunset 4:51pm.\nhttps://o4dvasq.github.io/sunset-forecast/"
+}
