@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-19T01:15:58.054Z",
+  "edition": "evening",
+  "date": "2026-12-18",
+  "rating": 28,
+  "rating_label": "Maybe",
+  "phenomena": [
+    {
+      "id": "calm",
+      "title": "Calm air",
+      "strength": 0.5,
+      "sites": [
+        "ocean-beach",
+        "lands-end",
+        "baker-beach",
+        "embarcadero"
+      ],
+      "text": "Wind under 5 mph at Ocean Beach, Lands End, Baker Beach and Embarcadero. Still water and clean reflections."
+    },
+    {
+      "id": "soft-light",
+      "title": "Soft overcast light",
+      "strength": 0.35,
+      "sites": [],
+      "text": "High overcast, no shadows. Even light for colour, detail and faces."
+    },
+    {
+      "id": "color",
+      "title": "Sunset colour",
+      "strength": 0.04,
+      "sites": [
+        "ocean-beach",
+        "lands-end",
+        "twin-peaks",
+        "hawk-hill",
+        "baker-beach",
+        "grand-view",
+        "mount-tam"
+      ],
+      "text": "Best at Mount Tamalpais: 4 (Skip). A solid deck of high cloud overhead, but a high deck 25 to 400 km out along the sunset line will block the light.",
+      "scores": {
+        "ocean-beach": 3,
+        "lands-end": 3,
+        "twin-peaks": 3,
+        "hawk-hill": 3,
+        "baker-beach": 3,
+        "grand-view": 3,
+        "mount-tam": 4
+      },
+      "best_site": "mount-tam"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "lagoon-reflection",
+      "site": null,
+      "because": "calm",
+      "rank": 0.275,
+      "title": "Calm air",
+      "place": "the Palace of Fine Arts lagoon",
+      "shot": "The rotunda lit and mirrored in the lagoon at blue hour.",
+      "kit": "18mm f/2.8 or 23mm f/2.8, tripod, f/8",
+      "sim": "Classic Chrome",
+      "note": null,
+      "from": "2026-12-19T01:03:19.720Z",
+      "to": "2026-12-19T01:22:44.373Z"
+    },
+    {
+      "id": "soft-steps",
+      "site": null,
+      "because": "soft-light",
+      "rank": 0.175,
+      "title": "Soft overcast light",
+      "place": "the 16th Avenue Tiled Steps and Hidden Garden Steps, or a street walk in the Mission or Chinatown",
+      "shot": "Shadowless light: mosaic colour at full saturation, or faces and shopfronts without hard contrast.",
+      "kit": "27mm f/1.2 or 23mm f/2.8",
+      "sim": "Reala Ace for colour, Acros for the street",
+      "note": null,
+      "from": "2026-12-18T21:53:19.720Z",
+      "to": "2026-12-19T01:22:44.373Z"
+    }
+  ],
+  "text": "Fri, Dec 18, evening\nMAYBE (28): Calm air\nGolden light from 4:12pm, sunset 4:53pm (bearing 241°), blue hour until 5:22pm\nAt Twin Peaks: 51°F, wind NE 3 mph\n\nWEATHER\n- Calm air. Wind under 5 mph at Ocean Beach, Lands End, Baker Beach and Embarcadero. Still water and clean reflections.\n- Soft overcast light. High overcast, no shadows. Even light for colour, detail and faces.\n- Sunset colour. Best at Mount Tamalpais: 4 (Skip). A solid deck of high cloud overhead, but a high deck 25 to 400 km out along the sunset line will block the light.\n\nSHOOT\n1. The Palace of Fine Arts lagoon, now to 5:22pm. The rotunda lit and mirrored in the lagoon at blue hour. Lens: 18mm f/2.8 or 23mm f/2.8, tripod, f/8. Sim: Classic Chrome.\n2. The 16th Avenue Tiled Steps and Hidden Garden Steps, or a street walk in the Mission or Chinatown, now to 5:22pm. Shadowless light: mosaic colour at full saturation, or faces and shopfronts without hard contrast. Lens: 27mm f/1.2 or 23mm f/2.8. Sim: Reala Ace for colour, Acros for the street.\n\nTomorrow morning: Skip (18), soft overcast light. Sunrise 7:20am.\nhttps://o4dvasq.github.io/sunset-forecast/"
+}
