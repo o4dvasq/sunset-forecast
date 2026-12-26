@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-26T16:59:28.895Z",
+  "edition": "morning",
+  "date": "2026-12-26",
+  "rating": 45,
+  "rating_label": "Maybe",
+  "phenomena": [
+    {
+      "id": "wind",
+      "title": "Dangerous wind",
+      "strength": 0.8,
+      "sites": [],
+      "text": "Gusts to 49 mph. Stay off exposed ridges and cliffs.",
+      "gust_mph": 48.587745138888884
+    },
+    {
+      "id": "socked-in",
+      "title": "Deep marine layer",
+      "strength": 0.6,
+      "sites": [
+        "mount-tam"
+      ],
+      "text": "Low cloud top about 1500 m, too deep to get above near the city. Grey, soft and quiet light.",
+      "top_m": 1497.9056863888889
+    },
+    {
+      "id": "rain",
+      "title": "Steady rain",
+      "strength": 0.6,
+      "sites": [],
+      "text": "Rain through most of the session (91% of it wet). Wet streets and reflections; no sky."
+    },
+    {
+      "id": "big-surf",
+      "title": "Big surf",
+      "strength": 0.6,
+      "sites": [
+        "ocean-beach",
+        "lands-end"
+      ],
+      "text": "Waves about 10 ft at 12 s off Ocean Beach. Keep back from the wash."
+    },
+    {
+      "id": "color",
+      "title": "Sunrise colour",
+      "strength": 0.03,
+      "sites": [
+        "twin-peaks",
+        "hawk-hill",
+        "grand-view",
+        "mount-tam",
+        "embarcadero"
+      ],
+      "text": "Best at Twin Peaks: 3 (Skip). Marine layer below; this spot may sit above it, but the horizon is a gamble.",
+      "scores": {
+        "twin-peaks": 3,
+        "hawk-hill": 1,
+        "grand-view": 0,
+        "mount-tam": 3,
+        "embarcadero": 0
+      },
+      "best_site": "twin-peaks"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "big-surf",
+      "site": "lands-end",
+      "because": "big-surf",
+      "rank": 0.44999999999999996,
+      "title": "Big surf",
+      "place": "Fort Point, or the Lands End overlooks above Sutro Baths",
+      "shot": "Sets wrapping the Fort Point seawall under the bridge, or spray exploding on the Lands End rocks. Stay above the wash.",
+      "kit": "XC 50-230mm; 1/1000 s to freeze spray or 1/4 s on a tripod for streaks",
+      "sim": "Classic Chrome",
+      "note": null,
+      "from": "2026-12-26T15:23:53.193Z",
+      "to": "2026-12-26T16:04:56.271Z"
+    },
+    {
+      "id": "rain-transit",
+      "site": null,
+      "because": "rain",
+      "rank": 0.39,
+      "title": "Steady rain",
+      "place": "Market Street and the Muni stops downtown",
+      "shot": "Commuters and umbrellas, streetcar windows beaded with rain, headlights in the puddles.",
+      "kit": "23mm f/2.8 or 27mm f/1.2, 1/250 s; shoot from shelter",
+      "sim": "Acros",
+      "note": null,
+      "from": "2026-12-26T14:54:29.217Z",
+      "to": "2026-12-26T17:53:53.193Z"
+    },
+    {
+      "id": "fog-minimal",
+      "site": null,
+      "because": "socked-in",
+      "rank": 0.36,
+      "title": "Deep marine layer",
+      "place": "Ocean Beach, or Fort Point under the bridge",
+      "shot": "Minimalism: lone figures on the sand, the bridge deck vanishing into grey, the Sutro Baths walls as simple shapes.",
+      "kit": "56mm f/1.7 to isolate; expose a stop over so the fog stays white",
+      "sim": "Acros",
+      "note": null,
+      "from": "2026-12-26T14:54:29.217Z",
+      "to": "2026-12-26T17:53:53.193Z"
+    }
+  ],
+  "text": "Sat, Dec 26, morning\nMAYBE (45): Big surf\nFirst light 6:54am, sunrise 7:23am (bearing 119°), golden light until 8:04am\nAt Twin Peaks: 53°F, wind S 11 mph\n\nWEATHER\n- Dangerous wind. Gusts to 49 mph. Stay off exposed ridges and cliffs.\n- Deep marine layer. Low cloud top about 1500 m, too deep to get above near the city. Grey, soft and quiet light.\n- Steady rain. Rain through most of the session (91% of it wet). Wet streets and reflections; no sky.\n- Big surf. Waves about 10 ft at 12 s off Ocean Beach. Keep back from the wash.\n\nSHOOT\n1. Fort Point, or the Lands End overlooks above Sutro Baths, 7:23am to 8:04am. Sets wrapping the Fort Point seawall under the bridge, or spray exploding on the Lands End rocks. Stay above the wash. Lens: XC 50-230mm; 1/1000 s to freeze spray or 1/4 s on a tripod for streaks. Sim: Classic Chrome.\n2. Market Street and the Muni stops downtown, now to 9:53am. Commuters and umbrellas, streetcar windows beaded with rain, headlights in the puddles. Lens: 23mm f/2.8 or 27mm f/1.2, 1/250 s; shoot from shelter. Sim: Acros.\n3. Ocean Beach, or Fort Point under the bridge, now to 9:53am. Minimalism: lone figures on the sand, the bridge deck vanishing into grey, the Sutro Baths walls as simple shapes. Lens: 56mm f/1.7 to isolate; expose a stop over so the fog stays white. Sim: Acros.\n\nTonight: Don't miss (75), clearing storm. Sunset 4:57pm.\nhttps://o4dvasq.github.io/sunset-forecast/"
+}
